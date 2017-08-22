@@ -1,1 +1,2 @@
-Welcome to the NetWizard wiki!
+![](https://github.com/myral/NetWizard/blob/master/netwizard.jpeg?raw=true)
+
